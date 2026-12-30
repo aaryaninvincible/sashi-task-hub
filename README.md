@@ -5,6 +5,10 @@ A high-performance, premium full-stack task management solution developed by **S
 
 Team Task Manager is a production-ready full-stack web app for managing projects, team members, tasks, priorities, comments, invitations, and overdue work. It is built with a clear role model: admins control the workspace, while members focus on the tasks assigned to them.
 
+## Where to start
+
+Read the role model before testing task assignment. Compare what a manager and a team member can see and verify access with separate test accounts.
+
 ## Highlights
 
 - Role-based dashboards for Admin and Member users
